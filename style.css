@@ -1,0 +1,364 @@
+body
+{
+    margin-top: 0px;
+    margin: 10px;
+}
+
+.nav
+{
+    display: flex;
+    justify-content: center;
+    
+}
+.logo
+{
+    font-family: "Agrave Pro", cursive;
+    margin-left: 10px;
+}
+.tseg
+{
+    color: red;
+    
+}
+.link
+{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    align-items: center;
+    flex: 1;
+}
+.link a
+{
+    color: black;
+    text-decoration: none;
+}
+.link a:hover
+{
+    color: gray;
+    border: 1px solid black;
+    border-radius: 15px;
+    padding: 10px;
+}
+.search
+{
+    display: flex;
+    align-items: center;
+}
+.search input
+{
+    border-radius: 5px;
+    background-color: aliceblue;
+}
+.heart
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 20px;
+}
+
+.sections
+{
+    display: flex;
+    gap: 10px;
+
+}
+.section1
+{
+    position: relative;
+    background-color:rgb(102, 18, 181);
+    flex: 1;
+    border-radius: 15px;
+    padding: 10px;
+
+}
+
+.section
+{
+   flex: 1;
+}
+
+.section2
+{
+    background-color: burlywood;
+    border-radius: 15px;
+    padding: 10px;
+}
+.section3
+{
+    background-color: aqua;
+    border-radius: 15px;
+    padding: 10px;
+
+}
+.orange
+{
+    color: orange;
+}
+.section1 h1,p
+{
+    color: white;
+    margin-bottom: 20px;
+}
+.mmm
+{
+    color: black;
+    text-decoration: none;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    bottom: 40px;
+    position: absolute;
+
+}
+.section3 h3
+{
+    color: green;
+}
+.section2 h3
+{
+    color:purple;
+}
+.category{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    align-items: center;
+
+}
+.category a
+{
+    color: black;
+    text-decoration: none;
+    border: 1px solid black;
+    border-radius: 15px;
+    padding: 3px;
+    background-color:cornsilk;
+    margin: 10px;
+}
+.category a:hover
+{
+    background-color: black;
+    color: white;
+}
+
+.box
+{
+    display: flex;
+    gap: 10px;
+    justify-content: space-around;
+
+}
+.box1
+{
+    position: relative;
+    background-color:darkgrey;
+    border-radius: 10px;
+    padding: 10px;
+
+}
+.box2
+{
+    background-color:darkgrey;
+    border-radius: 10px;
+    padding: 10px;
+    position: relative;
+}
+.box3
+{
+    background-color:darkgray;
+    border-radius: 10px;
+    padding: 10px;
+    position: relative;
+}
+.box4
+{
+    background-color: darkgray;
+    border-radius: 10px;
+    padding: 10px;
+    position: relative;
+}
+.photo1
+{
+    display: flex;
+    background-color:aquamarine;
+    width: 330px;
+    height: 200px;
+    justify-content: center;
+    border-radius: 10px;
+}
+.photo1 img{
+    display: flex;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+}
+.photo2
+{
+    display: flex;
+    background-color:rgb(193, 90, 193);
+    width: 330px;
+    height: 200px;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.photo2 img{
+    display: flex;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+    
+}
+.photo3
+{
+    display: flex;
+    background-color:rgb(255, 255, 44);
+    width: 330px;
+    height: 200px;
+    justify-content: center;
+    border-radius: 10px;
+}
+.photo3 img{
+    display: flex;
+    height: 180px;
+    justify-content: center;
+    align-items: center;
+
+}
+.photo4
+{
+    display: flex;
+    background-color: rgb(255, 192, 228);
+    width: 330px;
+    height: 200px;
+    justify-content: center;
+    border-radius: 10px;
+}
+.photo4 img{
+    display: flex;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+}
+.product1
+{
+    position: absolute;
+    top: 24px;
+    left: 24px;
+}
+.photo1
+{
+    position: relative;
+}
+.fa-regular fa-heart
+{
+    position: absolute;
+   
+}
+.sale1
+{
+    color: white;
+    text-decoration: none;
+    border: 1px solid yellow;
+    background-color: orange;
+    border-radius: 10px;
+    text-align: center;
+    left: 15px;
+    position: absolute;
+    top: 15px;   
+}
+.pin1
+{ 
+    position: absolute;
+    top: 18px;
+    right: 15px;
+    color: orange;
+}
+.photo2
+{
+    position: relative;
+}
+.fa-regular fa-heart
+{
+    position: absolute;
+}
+.sale2
+{
+    color: white;
+    text-decoration: none;
+    border: 1px solid black;
+    background-color: black;
+    border-radius: 10px;
+    text-align: center;
+    left: 15px;
+    position: absolute;
+    top: 15px;
+    padding: 2px;
+}
+.pin2
+{
+    position: absolute;
+    top: 18px;
+    right: 15px;
+}
+
+.photo3
+{
+    position: relative;
+}
+.fa-regular fa-heart
+{
+    position: absolute;
+}
+.sale3
+{
+    color: white;
+    text-decoration: none;
+    border: 1px solid yellow;
+    background-color: orange;
+    border-radius: 10px;
+    text-align: center;
+    left: 15px;
+    position: absolute;
+    top: 15px;
+    padding: 2px;
+}
+.pin3
+{
+    position: absolute;
+    top: 18px;
+    right: 15px;
+    color: orange;
+}
+.photo4
+{
+    position: relative;
+}
+.fa-regular fa-heart
+{
+    position: absolute;
+}
+.sale4
+{
+    color: white;
+    text-decoration: none;
+    border: 1px solid black;
+    background-color: black;
+    border-radius: 10px;
+    text-align: center;
+    left: 15px;
+    position: absolute;
+    top: 15px;
+    padding: 0px;
+}
+.pin4
+{
+    position: absolute;
+    top: 18px;
+    right: 15px;
+}
